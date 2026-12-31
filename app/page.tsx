@@ -80,12 +80,6 @@ export default function Home() {
               <span className="font-semibold">Chrome extension to watch multiple videos at once </span>
               <a className="text-blue-500 font-semibold hover:underline" href="https://videomosaic.app" target="_blank" rel="noopener noreferrer">Video Mosaic</a>
             </li>
-
-            <li>
-              <span className="font-semibold">My first websites, coded by hand without AI </span>
-              <a className="text-blue-500 font-semibold hover:underline" href="https://malikbarbier7.github.io/html-100-websites/main-site/" target="_blank" rel="noopener noreferrer">100 Websites</a>
-              <span className="text-neutral-700"> 2022</span>
-            </li>
           </ul>
         </div>
 
